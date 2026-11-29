@@ -125,6 +125,14 @@
         "source": "skyscanner",
         "stops": 2
       },
+      "Air Canada, ANA": {
+        "currency": "CNY",
+        "fetch_date": "2026-11-29",
+        "flight_no": "",
+        "price": 7970,
+        "source": "fast_flights",
+        "stops": 1
+      },
       "Air Transat": {
         "currency": "CNY",
         "fetch_date": "2026-11-07",
@@ -207,8 +215,8 @@
       }
     }
   },
-  "generated_at": "2026-11-28T16:02:36+08:00",
-  "latest_fetch_date": "2026-11-28",
+  "generated_at": "2026-11-29T15:42:44+08:00",
+  "latest_fetch_date": "2026-11-29",
   "route": "yul-nrt",
   "sources": [
     "fast_flights",
