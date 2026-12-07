@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T15:47:10+08:00",
+  "generated_at": "2026-12-07T16:30:18+08:00",
   "meta": {
     "run_stats": {
-      "fetched_count": 902,
+      "fetched_count": 900,
       "routes_failed": 0,
       "routes_ok": 2,
       "routes_total": 2,
-      "run_date": "2026-12-06"
+      "run_date": "2026-12-07"
     },
     "serpapi_remaining_quota": 240
   },
@@ -26,9 +26,9 @@
             "airline": "Delta",
             "currency": "CNY",
             "depart_time": "06:00",
-            "fetch_date": "2026-12-06",
+            "fetch_date": "2026-12-07",
             "flight_no": "",
-            "price": 5350
+            "price": 3982
           },
           "series": [
             {
@@ -275,6 +275,11 @@
               "currency": "CNY",
               "fetch_date": "2026-12-06",
               "price": 5350
+            },
+            {
+              "currency": "CNY",
+              "fetch_date": "2026-12-07",
+              "price": 3982
             }
           ]
         },
@@ -291,9 +296,9 @@
             "airline": "Delta",
             "currency": "CNY",
             "depart_time": "16:49",
-            "fetch_date": "2026-12-06",
+            "fetch_date": "2026-12-07",
             "flight_no": "",
-            "price": 5494
+            "price": 5501
           },
           "series": [
             {
@@ -550,6 +555,11 @@
               "currency": "CNY",
               "fetch_date": "2026-12-06",
               "price": 5494
+            },
+            {
+              "currency": "CNY",
+              "fetch_date": "2026-12-07",
+              "price": 5501
             }
           ]
         }
@@ -570,9 +580,9 @@
             "airline": "Air Canada",
             "currency": "CNY",
             "depart_time": "12:40",
-            "fetch_date": "2026-12-06",
+            "fetch_date": "2026-12-07",
             "flight_no": "",
-            "price": 4781
+            "price": 4795
           },
           "series": [
             {
@@ -804,6 +814,11 @@
               "currency": "CNY",
               "fetch_date": "2026-12-06",
               "price": 4781
+            },
+            {
+              "currency": "CNY",
+              "fetch_date": "2026-12-07",
+              "price": 4795
             }
           ]
         },
@@ -817,12 +832,12 @@
             "price": 3841
           },
           "latest": {
-            "airline": "United",
+            "airline": "Air Canada, United",
             "currency": "CNY",
-            "depart_time": "06:00",
-            "fetch_date": "2026-12-06",
+            "depart_time": "21:20",
+            "fetch_date": "2026-12-07",
             "flight_no": "",
-            "price": 7286
+            "price": 6113
           },
           "series": [
             {
@@ -1079,6 +1094,11 @@
               "currency": "CNY",
               "fetch_date": "2026-12-06",
               "price": 7286
+            },
+            {
+              "currency": "CNY",
+              "fetch_date": "2026-12-07",
+              "price": 6113
             }
           ]
         }
