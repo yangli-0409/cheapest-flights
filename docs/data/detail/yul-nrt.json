@@ -101,11 +101,11 @@
       },
       "United": {
         "currency": "CNY",
-        "fetch_date": "2026-10-30",
-        "flight_no": "UA",
-        "price": 7504,
-        "source": "skyscanner",
-        "stops": 1
+        "fetch_date": "2026-12-08",
+        "flight_no": "",
+        "price": 4759,
+        "source": "fast_flights",
+        "stops": 2
       },
       "WestJet": {
         "currency": "CNY",
@@ -135,9 +135,9 @@
       },
       "Air Canada, United": {
         "currency": "CNY",
-        "fetch_date": "2026-12-07",
+        "fetch_date": "2026-12-08",
         "flight_no": "",
-        "price": 6113,
+        "price": 6091,
         "source": "fast_flights",
         "stops": 2
       },
@@ -223,8 +223,8 @@
       }
     }
   },
-  "generated_at": "2026-12-07T16:30:21+08:00",
-  "latest_fetch_date": "2026-12-07",
+  "generated_at": "2026-12-08T19:00:04+08:00",
+  "latest_fetch_date": "2026-12-08",
   "route": "yul-nrt",
   "sources": [
     "fast_flights",

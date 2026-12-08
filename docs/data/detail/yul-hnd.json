@@ -207,10 +207,10 @@
       },
       "United": {
         "currency": "CNY",
-        "fetch_date": "2026-10-31",
-        "flight_no": "UA",
-        "price": 7172,
-        "source": "skyscanner",
+        "fetch_date": "2026-12-08",
+        "flight_no": "",
+        "price": 3895,
+        "source": "fast_flights",
         "stops": 1
       },
       "WestJet": {
@@ -223,8 +223,8 @@
       }
     }
   },
-  "generated_at": "2026-12-07T16:30:21+08:00",
-  "latest_fetch_date": "2026-12-07",
+  "generated_at": "2026-12-08T19:00:04+08:00",
+  "latest_fetch_date": "2026-12-08",
   "route": "yul-hnd",
   "sources": [
     "fast_flights",
