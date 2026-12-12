@@ -149,6 +149,14 @@
         "source": "fast_flights",
         "stops": 1
       },
+      "Air Canada, United": {
+        "currency": "CNY",
+        "fetch_date": "2026-12-12",
+        "flight_no": "",
+        "price": 3607,
+        "source": "fast_flights",
+        "stops": 1
+      },
       "Air Transat": {
         "currency": "CNY",
         "fetch_date": "2026-11-03",
@@ -231,8 +239,8 @@
       }
     }
   },
-  "generated_at": "2026-12-11T23:21:44+08:00",
-  "latest_fetch_date": "2026-12-11",
+  "generated_at": "2026-12-12T22:57:03+08:00",
+  "latest_fetch_date": "2026-12-12",
   "route": "yul-hnd",
   "sources": [
     "fast_flights",
