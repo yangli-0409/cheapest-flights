@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T21:38:24+08:00",
+  "generated_at": "2026-12-14T22:29:44+08:00",
   "meta": {
     "run_stats": {
       "fetched_count": 0,
       "routes_failed": 2,
       "routes_ok": 0,
       "routes_total": 2,
-      "run_date": "2026-12-13"
+      "run_date": "2026-12-14"
     },
     "serpapi_remaining_quota": 240
   },
